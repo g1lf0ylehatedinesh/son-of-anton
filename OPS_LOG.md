@@ -12,4 +12,5 @@
 [2024-04-01 00:28 -0800] test: verify detection of stale TODO comments
 [2024-04-01 03:13 -0800] fix(cli): add --dry-run guard for fragile developers
 [2024-04-01 03:51 -0800] feat(audit): flag catch-all Exception handlers
+[2024-04-01 03:51 -0800] fix(cli): add --dry-run guard for fragile developers
 ```
