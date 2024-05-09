@@ -21,4 +21,5 @@
 [2024-04-23 23:50 -0800] fix(cli): add --dry-run guard for fragile developers
 [2024-05-04 01:24 -0800] chore: purge self-referential wrapper modules
 [2024-05-04 03:02 -0800] perf(scan): parallelize AST traversal across worker pool
+[2024-05-09 03:28 -0800] feat(audit): flag catch-all Exception handlers
 ```
