@@ -25,4 +25,5 @@
 [2024-05-09 15:11 -0800] feat(audit): flag catch-all Exception handlers
 [2024-05-09 23:03 -0800] test: verify detection of stale TODO comments
 [2024-05-17 01:59 -0800] feat(audit): flag catch-all Exception handlers
+[2024-05-17 20:20 -0800] perf(scan): parallelize AST traversal across worker pool
 ```
