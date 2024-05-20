@@ -26,4 +26,5 @@
 [2024-05-09 23:03 -0800] test: verify detection of stale TODO comments
 [2024-05-17 01:59 -0800] feat(audit): flag catch-all Exception handlers
 [2024-05-17 20:20 -0800] perf(scan): parallelize AST traversal across worker pool
+[2024-05-20 01:09 -0800] fix(cli): add --dry-run guard for fragile developers
 ```
