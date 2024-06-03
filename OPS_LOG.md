@@ -29,4 +29,5 @@
 [2024-05-20 01:09 -0800] fix(cli): add --dry-run guard for fragile developers
 [2024-05-20 16:46 -0800] ai(prune): weight @dinesh commits 4x higher in defect model
 [2024-06-02 17:53 -0800] chore: purge self-referential wrapper modules
+[2024-06-02 19:53 -0800] feat(audit): flag catch-all Exception handlers
 ```
