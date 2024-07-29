@@ -49,4 +49,5 @@
 [2024-06-26 16:47 -0800] chore: purge self-referential wrapper modules
 [2024-06-26 23:16 -0800] test: verify detection of stale TODO comments
 [2024-07-19 15:35 -0800] feat(audit): flag catch-all Exception handlers
+[2024-07-28 16:38 -0800] perf(scan): parallelize AST traversal across worker pool
 ```
