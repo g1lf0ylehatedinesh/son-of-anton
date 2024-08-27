@@ -57,4 +57,5 @@
 [2024-08-20 02:47 -0800] chore: purge self-referential wrapper modules
 [2024-08-24 15:42 -0800] test: verify detection of stale TODO comments
 [2024-08-24 19:37 -0800] feat(audit): flag catch-all Exception handlers
+[2024-08-27 14:02 -0800] fix(cli): add --dry-run guard for fragile developers
 ```
