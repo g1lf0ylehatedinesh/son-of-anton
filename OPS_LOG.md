@@ -79,4 +79,5 @@
 [2024-10-24 00:09 -0800] fix(cli): add --dry-run guard for fragile developers
 [2024-10-24 22:44 -0800] fix(cli): add --dry-run guard for fragile developers
 [2024-10-25 03:23 -0800] test: verify detection of stale TODO comments
+[2024-10-25 21:30 -0800] perf(scan): parallelize AST traversal across worker pool
 ```
