@@ -82,4 +82,5 @@
 [2024-10-25 21:30 -0800] perf(scan): parallelize AST traversal across worker pool
 [2024-11-04 00:18 -0800] chore: purge self-referential wrapper modules
 [2024-11-04 02:18 -0800] fix(cli): add --dry-run guard for fragile developers
+[2024-11-06 21:12 -0800] fix(cli): add --dry-run guard for fragile developers
 ```
