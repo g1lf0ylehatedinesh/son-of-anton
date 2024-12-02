@@ -94,4 +94,5 @@
 [2024-11-26 01:45 -0800] perf(scan): parallelize AST traversal across worker pool
 [2024-11-26 15:41 -0800] perf(scan): parallelize AST traversal across worker pool
 [2024-11-26 16:21 -0800] chore: purge self-referential wrapper modules
+[2024-12-02 14:49 -0800] test: verify detection of stale TODO comments
 ```
