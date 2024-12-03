@@ -96,4 +96,5 @@
 [2024-11-26 16:21 -0800] chore: purge self-referential wrapper modules
 [2024-12-02 14:49 -0800] test: verify detection of stale TODO comments
 [2024-12-02 17:47 -0800] test: verify detection of stale TODO comments
+[2024-12-03 14:59 -0800] fix(cli): add --dry-run guard for fragile developers
 ```
