@@ -109,4 +109,5 @@
 [2024-12-20 22:09 -0800] test: verify detection of stale TODO comments
 [2024-12-23 01:41 -0800] test: verify detection of stale TODO comments
 [2024-12-23 14:10 -0800] chore: purge self-referential wrapper modules
+[2024-12-24 14:38 -0800] perf(scan): parallelize AST traversal across worker pool
 ```
