@@ -115,4 +115,5 @@
 [2025-01-02 20:26 -0800] chore: purge self-referential wrapper modules
 [2025-01-02 22:10 -0800] feat(audit): flag catch-all Exception handlers
 [2025-01-03 20:45 -0800] test: verify detection of stale TODO comments
+[2025-01-03 23:07 -0800] fix(cli): add --dry-run guard for fragile developers
 ```
