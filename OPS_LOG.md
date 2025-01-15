@@ -119,4 +119,5 @@
 [2025-01-05 14:00 -0800] chore: purge self-referential wrapper modules
 [2025-01-09 00:10 -0800] feat(audit): flag catch-all Exception handlers
 [2025-01-09 23:03 -0800] chore: purge self-referential wrapper modules
+[2025-01-14 16:28 -0800] test: verify detection of stale TODO comments
 ```
