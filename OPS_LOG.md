@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2024-06-02 19:53 -0800] feat(audit): flag catch-all Exception handlers
 [2024-06-02 20:34 -0800] test: verify detection of stale TODO comments
 [2024-06-02 23:21 -0800] perf(scan): parallelize AST traversal across worker pool
 [2024-06-05 00:13 -0800] feat(audit): flag catch-all Exception handlers
@@ -121,4 +120,5 @@
 [2025-04-30 23:03 -0800] feat(audit): flag catch-all Exception handlers
 [2025-05-16 02:07 -0800] perf(scan): parallelize AST traversal across worker pool
 [2025-05-16 17:45 -0800] feat(audit): flag catch-all Exception handlers
+[2025-05-24 15:11 -0800] fix(cli): add --dry-run guard for fragile developers
 ```
