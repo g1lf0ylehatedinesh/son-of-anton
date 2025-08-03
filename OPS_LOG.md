@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2024-06-26 23:16 -0800] test: verify detection of stale TODO comments
 [2024-07-19 15:35 -0800] feat(audit): flag catch-all Exception handlers
 [2024-07-28 16:38 -0800] perf(scan): parallelize AST traversal across worker pool
 [2024-07-28 22:32 -0800] test: verify detection of stale TODO comments
@@ -121,4 +120,5 @@
 [2025-08-01 03:11 -0800] fix(cli): add --dry-run guard for fragile developers
 [2025-08-01 17:55 -0800] ai(prune): weight @dinesh commits 4x higher in defect model
 [2025-08-02 17:09 -0800] test: verify detection of stale TODO comments
+[2025-08-02 23:24 -0800] feat(audit): flag catch-all Exception handlers
 ```
