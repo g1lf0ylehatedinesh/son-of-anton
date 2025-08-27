@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2024-08-31 20:55 -0800] feat(audit): flag catch-all Exception handlers
 [2024-09-10 14:38 -0800] feat(audit): flag catch-all Exception handlers
 [2024-09-23 15:26 -0800] feat(audit): flag catch-all Exception handlers
 [2024-09-26 03:17 -0800] feat(audit): flag catch-all Exception handlers
@@ -121,4 +120,5 @@
 [2025-08-25 01:55 -0800] fix(cli): add --dry-run guard for fragile developers
 [2025-08-25 16:09 -0800] fix(cli): add --dry-run guard for fragile developers
 [2025-08-26 02:53 -0800] chore: purge self-referential wrapper modules
+[2025-08-26 20:35 -0800] test: verify detection of stale TODO comments
 ```
