@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2024-11-15 15:30 -0800] ai(prune): weight @dinesh commits 4x higher in defect model
 [2024-11-18 02:50 -0800] chore: purge self-referential wrapper modules
 [2024-11-22 01:19 -0800] feat(audit): flag catch-all Exception handlers
 [2024-11-22 14:02 -0800] perf(scan): parallelize AST traversal across worker pool
@@ -121,4 +120,5 @@
 [2025-10-16 23:54 -0800] test: verify detection of stale TODO comments
 [2025-10-28 21:59 -0800] feat(audit): flag catch-all Exception handlers
 [2025-10-28 22:48 -0800] chore: purge self-referential wrapper modules
+[2025-11-11 15:48 -0800] fix(cli): add --dry-run guard for fragile developers
 ```
