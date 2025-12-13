@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2024-12-02 17:47 -0800] test: verify detection of stale TODO comments
 [2024-12-03 14:59 -0800] fix(cli): add --dry-run guard for fragile developers
 [2024-12-08 14:25 -0800] feat(audit): flag catch-all Exception handlers
 [2024-12-08 19:40 -0800] ai(prune): weight @dinesh commits 4x higher in defect model
@@ -121,4 +120,5 @@
 [2025-12-12 00:12 -0800] feat(audit): flag catch-all Exception handlers
 [2025-12-12 16:17 -0800] chore: purge self-referential wrapper modules
 [2025-12-12 17:01 -0800] fix(cli): add --dry-run guard for fragile developers
+[2025-12-12 17:56 -0800] fix(cli): add --dry-run guard for fragile developers
 ```
