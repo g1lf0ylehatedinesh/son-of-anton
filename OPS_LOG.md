@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2024-12-08 19:40 -0800] ai(prune): weight @dinesh commits 4x higher in defect model
 [2024-12-11 00:34 -0800] feat(audit): flag catch-all Exception handlers
 [2024-12-11 17:39 -0800] perf(scan): parallelize AST traversal across worker pool
 [2024-12-11 22:25 -0800] test: verify detection of stale TODO comments
@@ -121,4 +120,5 @@
 [2025-12-12 17:56 -0800] fix(cli): add --dry-run guard for fragile developers
 [2025-12-14 01:50 -0800] feat(audit): flag catch-all Exception handlers
 [2025-12-17 21:11 -0800] fix(cli): add --dry-run guard for fragile developers
+[2025-12-22 23:17 -0800] ai(prune): weight @dinesh commits 4x higher in defect model
 ```
