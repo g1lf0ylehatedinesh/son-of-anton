@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2025-01-18 20:13 -0800] fix(cli): add --dry-run guard for fragile developers
 [2025-02-02 15:25 -0800] chore: purge self-referential wrapper modules
 [2025-02-02 16:04 -0800] chore: purge self-referential wrapper modules
 [2025-02-02 19:52 -0800] perf(scan): parallelize AST traversal across worker pool
@@ -121,4 +120,5 @@
 [2026-04-29 19:22 -0800] test: verify detection of stale TODO comments
 [2026-04-29 21:33 -0800] chore: purge self-referential wrapper modules
 [2026-04-30 21:39 -0800] chore: purge self-referential wrapper modules
+[2026-05-02 16:05 -0800] test: verify detection of stale TODO comments
 ```
