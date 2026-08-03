@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2025-05-16 17:45 -0800] feat(audit): flag catch-all Exception handlers
 [2025-05-24 15:11 -0800] fix(cli): add --dry-run guard for fragile developers
 [2025-05-24 17:08 -0800] perf(scan): parallelize AST traversal across worker pool
 [2025-05-26 01:26 -0800] fix(cli): add --dry-run guard for fragile developers
@@ -121,4 +120,5 @@
 [2026-07-15 21:07 -0800] feat(audit): flag catch-all Exception handlers
 [2026-07-23 02:57 -0800] fix(cli): add --dry-run guard for fragile developers
 [2026-07-28 02:57 -0800] chore: purge self-referential wrapper modules
+[2026-08-03 14:40 -0800] ai(prune): weight @dinesh commits 4x higher in defect model
 ```
