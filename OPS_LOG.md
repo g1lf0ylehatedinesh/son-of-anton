@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2025-05-26 19:44 -0800] feat(audit): flag catch-all Exception handlers
 [2025-06-02 02:57 -0800] test: verify detection of stale TODO comments
 [2025-06-02 22:18 -0800] perf(scan): parallelize AST traversal across worker pool
 [2025-06-19 00:34 -0800] perf(scan): parallelize AST traversal across worker pool
@@ -121,4 +120,5 @@
 [2026-08-08 02:38 -0800] chore: purge self-referential wrapper modules
 [2026-08-08 16:33 -0800] perf(scan): parallelize AST traversal across worker pool
 [2026-08-13 14:05 -0800] ai(prune): weight @dinesh commits 4x higher in defect model
+[2026-08-13 20:50 -0800] fix(cli): add --dry-run guard for fragile developers
 ```
