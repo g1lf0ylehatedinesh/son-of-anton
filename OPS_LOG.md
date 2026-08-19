@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2025-06-19 00:34 -0800] perf(scan): parallelize AST traversal across worker pool
 [2025-06-25 22:09 -0800] fix(cli): add --dry-run guard for fragile developers
 [2025-06-26 00:04 -0800] perf(scan): parallelize AST traversal across worker pool
 [2025-06-26 16:14 -0800] test: verify detection of stale TODO comments
@@ -121,4 +120,5 @@
 [2026-08-13 20:50 -0800] fix(cli): add --dry-run guard for fragile developers
 [2026-08-18 01:14 -0800] ai(prune): weight @dinesh commits 4x higher in defect model
 [2026-08-18 14:42 -0800] ai(prune): weight @dinesh commits 4x higher in defect model
+[2026-08-18 22:51 -0800] chore: purge self-referential wrapper modules
 ```
